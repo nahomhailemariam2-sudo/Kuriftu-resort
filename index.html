@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuriftu Resort & Spa | Luxury Lakeside Sanctuary</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="contact-info">
+                <span>📍 Bishoftu (Debre Zeit), Ethiopia</span>
+                <span>📞 +251 11 667 3333</span>
+            </div>
+            <div class="lang-switch">
+                <button onclick="setLanguage('en')" class="lang-btn active" id="btn-en">EN</button>
+                <span>/</span>
+                <button onclick="setLanguage('am')" class="lang-btn" id="btn-am">አማ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container nav-flex">
+            <div class="logo">KURIFTU <span>RESORT</span></div>
+            <nav class="nav-links">
+                <a href="#about" class="lang-text" data-en="About" data-am="ስለ እኛ">About</a>
+                <a href="#accommodation" class="lang-text" data-en="Villas" data-am="ቪላዎች">Villas</a>
+                <a href="#amenities" class="lang-text" data-en="Amenities" data-am="አገልግሎቶች">Amenities</a>
+                <a href="#reviews" class="lang-text" data-en="Reviews" data-am="ግምገማዎች">Reviews</a>
+                <a href="#contact" class="lang-text" data-en="Contact" data-am="ያግኙን">Contact</a>
+            </nav>
+            <a href="#contact" class="btn-primary lang-text" data-en="Book Stay" data-am="ክፍል ያስይዙ">Book Stay</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge lang-text" data-en="Lakeside Luxury & Heritage" data-am="የሐይቅ ዳር ቅንጦት እና ባህል">Lakeside Luxury & Heritage</span>
+            <h1 class="lang-text" data-en="Experience Ultimate Serenity at Kuriftu" data-am="በኩሪፍቱ እውነተኛ የዕረፍት ጊዜ ያሳልፉ">Experience Ultimate Serenity at Kuriftu</h1>
+            <p class="lang-text" data-en="Immerse yourself in East Africa's premier lakeside resort, offering world-class African-inspired luxury villas, water parks, and holistic spa treatments." data-am="በምስራቅ አፍሪካ አንደኛ በሆነው የሐይቅ ዳር ሪዞርት ውብ የቪላ ቤቶች፣ የውሃ ፓርክ እና ማራኪ ዕረፍት ይደሰቱ።">Immerse yourself in East Africa's premier lakeside resort, offering world-class African-inspired luxury villas, water parks, and holistic spa treatments.</p>
+            <div class="hero-btns">
+                <a href="#accommodation" class="btn-primary lang-text" data-en="Explore Villas" data-am="ቪላዎችን ይመልከቱ">Explore Villas</a>
+                <a href="#contact" class="btn-outline lang-text" data-en="Reserve Now" data-am="አሁን ያስይዙ">Reserve Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item fade-in">
+                <h3>5-Star</h3>
+                <p class="lang-text" data-en="Luxury Experience" data-am="ልዩ የቅንጦት አገልግሎት">Luxury Experience</p>
+            </div>
+            <div class="stat-item fade-in">
+                <h3>Waterpark</h3>
+                <p class="lang-text" data-en="Family Entertainment" data-am="የቤተሰብ መዝናኛ">Family Entertainment</p>
+            </div>
+            <div class="stat-item fade-in">
+                <h3>African Spa</h3>
+                <p class="lang-text" data-en="Holistic Wellness" data-am="የጤና እና ዕረፍት ማዕከል">Holistic Wellness</p>
+            </div>
+            <div class="stat-item fade-in">
+                <h3>Lakeside</h3>
+                <p class="lang-text" data-en="Scenic Views" data-am="ማራኪ የሐይቅ ዕይታ">Scenic Views</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container about-grid">
+            <div class="about-text fade-in">
+                <span class="sub-heading lang-text" data-en="WELCOME TO KURIFTU" data-am="እንኳን ወደ ኩሪፍቱ በደህና መጡ">WELCOME TO KURIFTU</span>
+                <h2 class="lang-text" data-en="A Sanctuary of Peace by Lake Kuriftu" data-am="በኩሪፍቱ ሐይቅ ዳር የሚገኝ ሰላማዊ ማዕከል">A Sanctuary of Peace by Lake Kuriftu</h2>
+                <p class="lang-text" data-en="Nestled along the shores of Lake Bishoftu, Kuriftu Resort & Spa combines traditional Ethiopian architecture with modern luxury. Enjoy breathtaking water views, exceptional dining, and unmatched hospitality." data-am="በቢሾፍቱ ሐይቅ ዳር የሚገኘው ኩሪፍቱ ሪዞርት ከባህላዊ የኢትዮጵያ ንክኪዎች ጋር ዘመናዊ ቅንጦትን ያጣምራል። ውብ የሐይቅ ዕይታ እና ምርጥ እንግድነትን ያግኙ።">Nestled along the shores of Lake Bishoftu, Kuriftu Resort & Spa combines traditional Ethiopian architecture with modern luxury. Enjoy breathtaking water views, exceptional dining, and unmatched hospitality.</p>
+                <div class="about-features">
+                    <div class="feature-item">✓ <span class="lang-text" data-en="Private Lakeside Suites" data-am="የግል የሐይቅ ዳር ክፍሎች">Private Lakeside Suites</span></div>
+                    <div class="feature-item">✓ <span class="lang-text" data-en="Traditional & Continental Dining" data-am="ባህላዊ እና ዘመናዊ ምግቦች">Traditional & Continental Dining</span></div>
+                    <div class="feature-item">✓ <span class="lang-text" data-en="World-Class Water Park Access" data-am="ዓለም አቀፍ ደረጃ ያለው የውሃ ፓርክ">World-Class Water Park Access</span></div>
+                </div>
+            </div>
+            <div class="about-card fade-in">
+                <h3 class="lang-text" data-en="Resort Hours & Info" data-am="የሪዞርት መረጃ">Resort Hours & Info</h3>
+                <p>Check-in: 2:00 PM | Check-out: 11:00 AM</p>
+                <p class="lang-text" data-en="Open 7 Days a Week, Year-Round" data-am="በሳምንቱ 7 ቀናት በሥራ ላይ እንገኛለን">Open 7 Days a Week, Year-Round</p>
+                <div class="card-highlight">
+                    <span class="lang-text" data-en="Special Weekend Getaway Packages Available" data-am="ልዩ የሳምንት መጨረሻ ፓኬጆች አሉ">Special Weekend Getaway Packages Available</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodation / Villas Section -->
+    <section id="accommodation" class="section services">
+        <div class="container">
+            <span class="section-tag fade-in lang-text" data-en="LUXURY STAY" data-am="የቅንጦት መኖሪያዎች">LUXURY STAY</span>
+            <h2 class="section-title fade-in lang-text" data-en="Our Signature Villas" data-am="ቪላዎቻችን">Our Signature Villas</h2>
+            <div class="services-grid">
+                <div class="service-box fade-in">
+                    <div class="service-icon">🏡</div>
+                    <h3 class="lang-text" data-en="Lakeside King Villa" data-am="የሐይቅ ዳር ኪንግ ቪላ">Lakeside King Villa</h3>
+                    <p class="lang-text" data-en="Spacious private villa featuring panoramic views of Lake Kuriftu, a king-size bed, and a private stone balcony." data-am="ሰፊ የግል ቪላ ከሐይቁ ዕይታ፣ ከking-size አልጋ እና ከግል እርከን ጋር።">Spacious private villa featuring panoramic views of Lake Kuriftu, a king-size bed, and a private stone balcony.</p>
+                    <span class="service-price">From $250 / Night</span>
+                </div>
+                <div class="service-box fade-in">
+                    <div class="service-icon">🌿</div>
+                    <h3 class="lang-text" data-en="Garden Suite Villa" data-am="የአትክልት ስፍራ ቪላ">Garden Suite Villa</h3>
+                    <p class="lang-text" data-en="Nestled within lush green tropical gardens, offering ultimate privacy, quiet ambiance, and traditional African decor." data-am="በአትክልት ስፍራዎች የተከበበ፣ ከፍተኛ ግላዊነትን እና ባህላዊ ዲዛይን የያዘ።">Nestled within lush green tropical gardens, offering ultimate privacy, quiet ambiance, and traditional African decor.</p>
+                    <span class="service-price">From $200 / Night</span>
+                </div>
+                <div class="service-box fade-in">
+                    <div class="service-icon">👑</div>
+                    <h3 class="lang-text" data-en="Presidential Family Villa" data-am="የፕሬዚዳንት የቤተሰብ ቪላ">Presidential Family Villa</h3>
+                    <p class="lang-text" data-en="The ultimate luxury retreat equipped with multiple bedrooms, a private lounge, and direct lake access." data-am="ብዙ መኝታ ቤቶች ያሉት፣ የመዝናኛ ክፍል እና በቀጥታ ወደ ሐይቁ የሚወስድ መንገድ ያለው።">The ultimate luxury retreat equipped with multiple bedrooms, a private lounge, and direct lake access.</p>
+                    <span class="service-price">From $450 / Night</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="section packages">
+        <div class="container">
+            <span class="section-tag fade-in lang-text" data-en="WORLD-CLASS FACILITIES" data-am="አገልግሎቶች">WORLD-CLASS FACILITIES</span>
+            <h2 class="section-title fade-in lang-text" data-en="Resort Amenities & Experiences" data-am="ተጨማሪ አገልግሎቶች">Resort Amenities & Experiences</h2>
+            <div class="packages-grid">
+                <div class="package-box fade-in">
+                    <h3 class="lang-text" data-en="Kuriftu Water Park" data-am="ኩሪፍቱ የውሃ ፓርክ">Kuriftu Water Park</h3>
+                    <div class="pkg-price">Fun & Thrills</div>
+                    <p class="lang-text" data-en="East Africa's largest water amusement park featuring thrilling slides, wave pools, and family attractions." data-am="አጓጊ ተንሸራታቾች እና የውሃ መዝናኛዎች ያሉት ትልቁ የውሃ ፓርክ።">East Africa's largest water amusement park featuring thrilling slides, wave pools, and family attractions.</p>
+                    <a href="#contact" class="btn-primary lang-text" data-en="Learn More" data-am="ተጨማሪ ይወቁ">Learn More</a>
+                </div>
+                <div class="package-box featured fade-in">
+                    <span class="badge-pop lang-text" data-en="MOST POPULAR" data-am="በጣም ተወዳጅ">MOST POPULAR</span>
+                    <h3 class="lang-text" data-en="Kuriftu African Spa" data-am="ኩሪፍቱ አፍሪካን ስፓ">Kuriftu African Spa</h3>
+                    <div class="pkg-price">Holistic Care</div>
+                    <p class="lang-text" data-en="Rejuvenate your body and mind with signature massages, steam baths, and organic wellness treatments." data-am="ሰውነትዎን እና አእምሮዎን በሚያድሱ ልዩ ማሳጆች እና የጤና ህክምናዎች ዘና ይበሉ።">Rejuvenate your body and mind with signature massages, steam baths, and organic wellness treatments.</p>
+                    <a href="#contact" class="btn-primary lang-text" data-en="Book Spa Session" data-am="ስፓ ያስይዙ">Book Spa Session</a>
+                </div>
+                <div class="package-box fade-in">
+                    <h3 class="lang-text" data-en="Lakeside Dining" data-am="የሐይቅ ዳር ምግብ ቤት">Lakeside Dining</h3>
+                    <div class="pkg-price">Fine Cuisine</div>
+                    <p class="lang-text" data-en="Exquisite local and international dishes served right by the water with live cultural music performances." data-am="በሐይቁ ዳር የሚቀርቡ ጣፋጭ የሀገር ውስጥ እና የውጭ ሀገር ምግቦች ከባህላዊ ሙዚቃ ጋር።">Exquisite local and international dishes served right by the water with live cultural music performances.</p>
+                    <a href="#contact" class="btn-primary lang-text" data-en="View Menu" data-am="ምናኑን ይመልከቱ">View Menu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <span class="section-tag fade-in lang-text" data-en="GUEST EXPERIENCES" data-am="የእንግዶች አስተያየት">GUEST EXPERIENCES</span>
+            <h2 class="section-title fade-in lang-text" data-en="What Our Guests Say" data-am="የደንበኞቻችን ምስክርነት">What Our Guests Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="lang-text" data-en="&ldquo;Kuriftu Resort is absolute heaven! The view of Lake Bishoftu from our villa was breathtaking, and the African Spa experience completely melted away all my stress. Truly world-class hospitality in Ethiopia.&rdquo;" data-am="&ldquo;ኩሪፍቱ ሪዞርት ውብ ቦታ ነው! ከቪላችን የሚታየው የሐይቁ ዕይታ አስደናቂ ነበር፤ የስፓ አገልግሎቱም ውጥረትን ሙሉ በሙሉ ያስወግዳል።&rdquo;">&ldquo;Kuriftu Resort is absolute heaven! The view of Lake Bishoftu from our villa was breathtaking, and the African Spa experience completely melted away all my stress. Truly world-class hospitality in Ethiopia.&rdquo;</p>
+                    <h4>— Dr. Samuel T.</h4>
+                </div>
+                <div class="review-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="lang-text" data-en="&ldquo;An unforgettable weekend getaway! The rooms are beautifully decorated with authentic wooden craft, the food is exceptional, and the staff made us feel like royalty. Highly recommended for families and couples.&rdquo;" data-am="&ldquo;ለቤተሰብ እና ለጥንዶች የሚሆን የማይረሳ የዕረፍት ጊዜ! ክፍሎቹ በባህላዊ ዲዛይን ያጌጡ ናቸው፣ ምግቦቹም በጣም ጣፋጭ ናቸው።&rdquo;">&ldquo;An unforgettable weekend getaway! The rooms are beautifully decorated with authentic wooden craft, the food is exceptional, and the staff made us feel like royalty. Highly recommended for families and couples.&rdquo;</p>
+                    <h4>— Elena R.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Booking Section -->
+    <section id="contact" class="section contact">
+        <div class="container contact-grid">
+            <div class="fade-in">
+                <span class="sub-heading lang-text" data-en="RESERVATIONS" data-am="ቀጠሮ እና ጥያቄ">RESERVATIONS</span>
+                <h2 class="lang-text" data-en="Book Your Stay at Kuriftu" data-am="የኩሪፍቱ ቆይታዎን ያስይዙ">Book Your Stay at Kuriftu</h2>
+                <p class="lang-text" data-en="Contact us today or send an inquiry to reserve your luxury villa or plan your weekend getaway in Bishoftu." data-am="በቢሾፍቱ የሚኖሮትን የቅንጦት ቆይታ ለማስያዝ አሁኑኑ ያግኙን።">Contact us today or send an inquiry to reserve your luxury villa or plan your weekend getaway in Bishoftu.</p>
+                <div class="contact-details-box">
+                    <p><strong>Phone:</strong> +251 11 667 3333</p>
+                    <p><strong>Location:</strong> Bishoftu (Debre Zeit), Lake Kuriftu, Ethiopia</p>
+                    <p><strong>Hours:</strong> Open 24 Hours / 7 Days a Week</p>
+                </div>
+            </div>
+            <div class="contact-form-box fade-in">
+                <form onsubmit="event.preventDefault(); alert('Reservation inquiry sent successfully!');">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <select>
+                        <option class="lang-text" data-en="Select Accommodation / Package" data-am="ቪላ ወይም አገልግሎት ይምረጡ">Select Accommodation / Package</option>
+                        <option>Lakeside King Villa</option>
+                        <option>Garden Suite Villa</option>
+                        <option>Presidential Family Villa</option>
+                        <option>Kuriftu African Spa Package</option>
+                        <option>Water Park & Resort Getaway</option>
+                    </select>
+                    <button type="submit" class="btn-primary lang-text" data-en="Confirm Reservation" data-am="ጥያቄ ይላኩ">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-flex">
+            <p>&copy; 2026 Kuriftu Resort & Spa. All rights reserved.</p>
+            <p>Bishoftu, Ethiopia</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts for Language & Scroll Animations -->
+    <script>
+        function setLanguage(lang) {
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('btn-' + lang).classList.add('active');
+            
+            document.querySelectorAll('.lang-text').forEach(el => {
+                if(el.getAttribute('data-' + lang)) {
+                    el.innerText = el.getAttribute('data-' + lang);
+                }
+            });
+        }
+
+        // Scroll Fade-in Observer
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in').forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
